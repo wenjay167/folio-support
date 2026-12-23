@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>书匣 Folio · 支持与常见问题</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --paper: #f7f4ee;
+      --surface: #fffdf9;
+      --ink: #24211c;
+      --ink-2: #5c564c;
+      --line: #e4ddd0;
+      --accent: #a6543f;
+      --notice-bg: #fff3e6;
+      --notice-border: #d9a066;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --paper: #171512;
+        --surface: #221f1a;
+        --ink: #eee9e0;
+        --ink-2: #b9b0a3;
+        --line: #3a342b;
+        --accent: #df8b72;
+        --notice-bg: #2e2418;
+        --notice-border: #9a6c39;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--paper);
+      color: var(--ink);
+      font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+      line-height: 1.72;
+      -webkit-font-smoothing: antialiased;
+    }
+    .wrap {
+      max-width: 780px;
+      margin: 0 auto;
+      padding: 28px 20px 56px;
+    }
+    .draft-banner {
+      background: var(--notice-bg);
+      border: 1px solid var(--notice-border);
+      border-radius: 12px;
+      padding: 12px 16px;
+      font-size: 14px;
+      margin-bottom: 24px;
+    }
+    header {
+      margin-bottom: 28px;
+      padding-bottom: 18px;
+      border-bottom: 1px solid var(--line);
+    }
+    h1 {
+      margin: 0 0 8px;
+      font-size: 28px;
+      line-height: 1.28;
+      font-weight: 700;
+    }
+    .meta {
+      margin: 0;
+      color: var(--ink-2);
+      font-size: 14px;
+    }
+    nav.links {
+      margin-top: 12px;
+      font-size: 14px;
+    }
+    nav.links a { color: var(--accent); text-decoration: none; margin-right: 16px; }
+    nav.links a:hover { text-decoration: underline; }
+    section {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      padding: 20px 22px;
+      margin-bottom: 16px;
+    }
+    h2 {
+      margin: 0 0 10px;
+      font-size: 18px;
+      line-height: 1.4;
+    }
+    details {
+      border-top: 1px solid var(--line);
+      padding: 12px 0 4px;
+      margin-top: 10px;
+    }
+    details:first-of-type { border-top: none; margin-top: 0; padding-top: 4px; }
+    summary {
+      cursor: pointer;
+      font-weight: 600;
+      line-height: 1.5;
+    }
+    details p, details ol {
+      margin: 8px 0 6px;
+      color: var(--ink-2);
+      font-size: 15px;
+    }
+    ol, ul { padding-left: 20px; margin: 8px 0; }
+    li { margin-bottom: 5px; }
+    a { color: var(--accent); }
+    footer {
+      margin-top: 28px;
+      font-size: 13px;
+      color: var(--ink-2);
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+<header>
+      <h1>书匣 Folio · 支持与常见问题</h1>
+      <p class="meta">开发者：邵文健 ｜ 适用版本：3.0.0（32） ｜ 更新日期：2026 年 12 月 23 日</p>
+      <nav class="links" aria-label="相关页面">
+        <a href="privacy.html">隐私政策</a>
+        <a href="mailto:jayStephen96@outlook.com">邮件联系支持</a>
+      </nav>
+    </header>
+
+    <section>
+      <h2>快速开始</h2>
+      <p>书匣无需注册或登录，本机导入、阅读和笔记可离线使用：</p>
+      <ol>
+        <li>打开「书库」，点击右上角 <strong>+</strong> 或空书库按钮，从「文件」导入无 DRM 的电子书（如 EPUB、PDF、TXT、MOBI、AZW3、HTML、Markdown 等）。</li>
+        <li>想先体验排版、划线与转换，可直接点击「先读一本原创示例书」导入书匣原创中英示例 EPUB。</li>
+        <li>遇到问题时，可在「书库 → 我想…」或「设置 → 帮助与故障排查」中离线搜索具体型号与故障步骤。</li>
+      </ol>
+    </section>
+
+    <section>
+      <h2>常见问题与故障排查</h2>
+
+      <details open>
+        <summary>KPW6 离线插线到 iPhone 看不到书籍目录怎么办？</summary>
+        <p>部分原厂系统使用 MTP 协议（如 KPW6）：iPhone 系统可能识别到硬件，但「文件」应用无法列出书籍目录。</p>
+        <ol>
+          <li>无需为了排查而让 Kindle 联网，保持飞行模式即可。</li>
+          <li>在「设备」页按 <strong>品牌 → 系列 → 具体型号</strong> 选好你的阅读器，改用安卓联动助手或电脑 USB 中转。</li>
+          <li>手机端显示已发送不代表阅读器已入库，请在阅读器上实际打开核对。</li>
+        </ol>
+      </details>
+
+      <details>
+        <summary>安卓联动助手怎么安装？连不上或超时怎么办？</summary>
+        <ol>
+          <li><strong>独立 APK</strong>：安卓助手 <code>Folio-Android</code> 为独立侧载 APK，不会随 iOS App Store 自动安装，请先在安卓手机允许来源并完成安装。</li>
+          <li><strong>OTG 与飞行模式</strong>：用 OTG 转接头与数据线连接安卓手机和 Kindle，点「检测 Kindle」并授予 USB 权限，Kindle 全程保持飞行模式。</li>
+          <li><strong>同一 Wi-Fi 与手动关闭代理/VPN</strong>：让 iPhone 与安卓手机连接同一可信 Wi-Fi，传书前手动暂停两台手机上的 Clash Meta / VPN。书匣不会自动修改系统网络或 VPN 设置。</li>
+          <li><strong>本地网络权限与换路</strong>：若仍超时，检查 iPhone「设置 → 书匣 → 本地网络」权限，或直接在折叠诊断区切换为电脑 USB 传书。</li>
+        </ol>
+      </details>
+
+      <details>
+        <summary>有多台同型号阅读器怎么区分，会混库吗？</summary>
+        <p>书匣为每台阅读器档案生成独立编号，分别保存设备书目与封面，不采集硬件序列号。连接时请核对设备归属，选错档案可能导致记录混淆。保存档案时建议填写不同昵称并选择六种颜色标识；若昵称重复，界面会提醒并提供一键改名建议。</p>
+      </details>
+
+      <details>
+        <summary>格式转换和「机身模拟预览」和真实阅读器一样吗？</summary>
+        <p>转换会保留原书文件并输出新文件或独立副本。机身模拟预览展示 6"/7"/10" 阅读器、手机及黑白墨水轮廓下的近似排版，方便提前排查目录、封面、表格与换行；受设备系统字体与固件渲染差异影响，最终效果仍需在目标阅读器实际打开确认。</p>
+      </details>
+
+      <details>
+        <summary>整库备份包含哪些内容？是否加密？</summary>
+        <p>「书匣备份」文件夹为<strong>未加密明文备份</strong>，请保存在你控制的位置或私有云盘。备份不包含钥匙串 API 密钥与账号密码、离线模型、索引缓存、阅读器档案、内置浏览器数据与书签、未认领剪贴笔记。恢复前请核对预计写入空间；冲突默认跳过，偏好恢复默认关闭。</p>
+      </details>
+
+      <details>
+        <summary>书匣 AI 为什么提示仅支持 OPUS-MT 或缺少本机模型？会偷跑云端吗？</summary>
+        <p>不会自动切云端。内置的 OPUS-MT 仅用于离线翻译，自由阅读问答需使用按需下载的本机 Qwen3 模型（或由你主动配置并逐次确认的云端 API）。选文引用与双语制书均需单独确认；默认防剧透范围仅使用已读内容。</p>
+      </details>
+
+      <details>
+        <summary>内置浏览器下载与清除数据有什么注意事项？</summary>
+        <p>下载入库前弹窗会显示来源域名、文件名与大小、HTTP 非加密风险（如适用），并提醒你确认合法使用权。执行「清除浏览数据与登录态」会清空缓存、Cookie、登录态、打开的标签页与浏览历史，但会保留你的书签。</p>
+      </details>
+    </section>
+
+    <section>
+      <h2>联系技术支持</h2>
+      <p>如果上述说明未解决你的问题，请发邮件至开发者<strong>邵文健</strong>：<a href="mailto:jayStephen96@outlook.com">jayStephen96@outlook.com</a></p>
+      <p>为了更快定位，建议在邮件中简要说明：</p>
+      <ul>
+        <li>书匣版本（如 3.0.0 / 32）、iPhone 型号与 iOS 版本；</li>
+        <li>涉及的阅读器型号与系统模式（原厂 / KOReader / 其他，离线或联网）；</li>
+        <li>操作步骤与页面显示的错误提示文字。</li>
+      </ul>
+      <p><strong>安全提示</strong>：请勿在邮件中附带 API 密钥、账号密码、个人书籍全文或未脱敏的设备原始日志。</p>
+    </section>
+
+    <footer>
+      书匣 Folio · 邵文健 · 隐私政策与用户支持
+    </footer>
+  </div>
+</body>
+</html>
